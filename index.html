@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>מגבית פרו - הורדה</title>
+<meta name="description" content="מגבית פרו: ניהול המגבית, בכף היד. הורדה לאנדרואיד ולמחשב.">
+<style>
+:root{--ink:#fff;--soft:rgba(255,255,255,.8);--gold:#F7BE4E}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:Heebo,"Segoe UI",Arial,sans-serif;color:var(--ink);background:radial-gradient(120% 80% at 80% 0%,#0B2A33 0%,#050E14 60%);overflow-x:hidden}
+.blob{position:fixed;filter:blur(60px);opacity:.6;border-radius:50%;z-index:-1;animation:m 20s ease-in-out infinite alternate}
+@keyframes m{to{transform:translate(40px,60px) rotate(40deg)}}
+@media (prefers-reduced-motion:reduce){.blob{animation:none}}
+main{max-width:520px;margin:0 auto;padding:40px 18px 50px}
+.orb{width:96px;height:96px;margin:0 auto 14px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#FFF0C2,#FFC95A 45%,#F08A1C 80%,#A85407);box-shadow:0 0 60px 10px rgba(255,190,80,.45);display:flex;align-items:center;justify-content:center}
+h1{text-align:center;font-size:40px;margin:0;font-weight:900}
+.tag{text-align:center;color:var(--soft);margin:6px 0 26px}
+.lg{background:linear-gradient(160deg,rgba(255,255,255,.16),rgba(255,255,255,.04) 60%),rgba(5,18,26,.4);backdrop-filter:blur(22px) saturate(180%);-webkit-backdrop-filter:blur(22px) saturate(180%);border:1px solid rgba(255,255,255,.28);border-radius:24px;padding:18px;margin-bottom:16px;box-shadow:0 18px 40px rgba(0,0,0,.3)}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;height:58px;border-radius:29px;font-size:18px;font-weight:800;text-decoration:none;margin-bottom:10px}
+.gold{background:linear-gradient(180deg,#FFE7A8,#F7BE4E 55%,#E99A2E);color:#3A2200;box-shadow:0 10px 26px rgba(240,160,50,.35)}
+.line{color:#fff;border:1.5px solid rgba(255,255,255,.35);background:rgba(255,255,255,.08)}
+h2{font-size:18px;margin:0 0 10px}
+ol{margin:0;padding-inline-start:22px;line-height:1.7;color:var(--soft)}
+ol b{color:#fff}
+.code{font:800 26px/1.2 Consolas,monospace;letter-spacing:3px;text-align:center;direction:ltr;margin:8px 0 12px}
+.copy{width:100%;border:none;cursor:pointer;font:inherit}
+.small{font-size:13px;color:var(--soft);text-align:center;margin-top:20px}
+.hide{display:none}
+</style>
+</head>
+<body>
+<div class="blob" style="top:-80px;right:-80px;width:320px;height:320px;background:linear-gradient(140deg,#22D3C0,#0B7F86)"></div>
+<div class="blob" style="top:45%;left:-140px;width:340px;height:340px;background:linear-gradient(140deg,#FFB547,#FF7A3D);opacity:.4"></div>
+<div class="blob" style="bottom:-100px;right:-40px;width:330px;height:330px;background:linear-gradient(140deg,#7B61FF,#3A2BB8)"></div>
+<main>
+  <div class="orb" aria-hidden="true"><svg width="44" height="44" viewBox="0 0 24 24" fill="#fff"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3.2 4.5 7 4.5c2 0 3.6 1.1 5 2.9 1.4-1.8 3-2.9 5-2.9 3.8 0 6.1 3.9 4.6 7.3C19.5 16.4 12 21 12 21z"/></svg></div>
+  <h1>מגבית פרו</h1>
+  <p class="tag">ניהול המגבית, בכף היד</p>
+
+  <section class="lg hide" id="invite">
+    <h2>יש לך קוד הזמנה</h2>
+    <div class="code" id="code"></div>
+    <button class="btn gold copy" id="copyBtn">העתקת הקוד</button>
+    <p style="margin:4px 0 0;color:var(--soft);font-size:14px">מעתיקים את הקוד, מתקינים, ופותחים: האפליקציה תציע להיכנס איתו בלחיצה.</p>
+  </section>
+
+  <section class="lg" id="get">
+    <a class="btn gold" id="primary" href="#">הורדה</a>
+    <a class="btn line" id="secondary" href="#"></a>
+  </section>
+
+  <section class="lg hide" id="android">
+    <h2>התקנה באנדרואיד</h2>
+    <ol>
+      <li>לוחצים <b>הורדה</b>. אם כרום שואל, בוחרים <b>להוריד בכל זאת</b>.</li>
+      <li>כשההורדה מסתיימת, פותחים את הקובץ <b>MagbitPro.apk</b>.</li>
+      <li>אם הטלפון אומר שאסור להתקין: <b>הגדרות</b> ← מפעילים <b>לאפשר ממקור זה</b> ← חוזרים אחורה.</li>
+      <li>לוחצים <b>התקנה</b>, ואז <b>פתיחה</b>.</li>
+    </ol>
+  </section>
+
+  <section class="lg hide" id="windows">
+    <h2>התקנה במחשב (Windows)</h2>
+    <ol>
+      <li>לוחצים <b>הורדה</b> ופותחים את הקובץ <b>MagbitPro-Setup.exe</b>.</li>
+      <li>אם מופיע מסך כחול "Windows protected your PC": לוחצים <b>More info</b> ואז <b>Run anyway</b>.</li>
+      <li>מסיימים את ההתקנה. מגבית פרו תופיע בתפריט ההתחלה ועל שולחן העבודה.</li>
+    </ol>
+  </section>
+
+  <section class="lg hide" id="iphone">
+    <h2>אייפון</h2>
+    <p style="margin:0;color:var(--soft)">אין גרסה לאייפון. אפשר להשתמש במגבית פרו בטלפון אנדרואיד או במחשב Windows.</p>
+  </section>
+
+  <p class="small">אחרי ההתקנה: "קיבלתי קוד" למי שקיבל הזמנה, או "לפתוח חברה חדשה".</p>
+</main>
+<script>
+(function () {
+  var base = 'https://github.com/i0556786410-beep/magbit-releases/releases/latest/download/';
+  var apk = base + 'MagbitPro.apk', exe = base + 'MagbitPro-Setup.exe';
+  var ua = navigator.userAgent || '';
+  var android = /Android/i.test(ua), iphone = /iPhone|iPad|iPod/i.test(ua), win = /Windows/i.test(ua);
+  var p = document.getElementById('primary'), s = document.getElementById('secondary');
+  function show(id) { document.getElementById(id).classList.remove('hide'); }
+  if (android) { p.href = apk; p.textContent = 'הורדה לאנדרואיד'; s.href = exe; s.textContent = 'יש לי מחשב Windows'; show('android'); }
+  else if (iphone) { p.href = apk; p.textContent = 'הורדה לאנדרואיד'; s.href = exe; s.textContent = 'הורדה למחשב Windows'; show('iphone'); }
+  else { p.href = exe; p.textContent = 'הורדה למחשב Windows'; s.href = apk; s.textContent = 'הורדה לאנדרואיד'; show('windows'); show('android'); }
+  var c = (new URLSearchParams(location.search).get('c') || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
+  if (c.length >= 8 && c.length <= 20) {
+    document.getElementById('code').textContent = c.length === 12 ? c.slice(0, 4) + ' ' + c.slice(4, 8) + ' ' + c.slice(8) : c;
+    show('invite');
+    var b = document.getElementById('copyBtn');
+    b.onclick = function () {
+      var t = 'הקוד שלי למגבית פרו: ' + c;
+      var ok = function () { b.textContent = 'הקוד הועתק ✓'; };
+      if (navigator.clipboard) navigator.clipboard.writeText(t).then(ok, function () { prompt('העתיקו את הקוד:', c); });
+      else prompt('העתיקו את הקוד:', c);
+    };
+  }
+})();
+</script>
+</body>
+</html>
