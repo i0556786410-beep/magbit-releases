@@ -41,8 +41,9 @@ ol b{color:#fff}
   <section class="lg hide" id="invite">
     <h2>יש לך קוד הזמנה</h2>
     <div class="code" id="code"></div>
-    <button class="btn gold copy" id="copyBtn">העתקת הקוד</button>
-    <p style="margin:4px 0 0;color:var(--soft);font-size:14px">מעתיקים את הקוד, מתקינים, ופותחים: האפליקציה תציע להיכנס איתו בלחיצה.</p>
+    <a class="btn gold" id="openApp" href="#">כבר מותקן? פתיחה באפליקציה</a>
+    <button class="btn line copy" id="copyBtn">העתקת הקוד</button>
+    <p style="margin:4px 0 0;color:var(--soft);font-size:14px">האפליקציה עוד לא מותקנת? מעתיקים את הקוד, מתקינים ופותחים: היא תציע להיכנס איתו בלחיצה.</p>
   </section>
 
   <section class="lg" id="get">
@@ -91,6 +92,7 @@ ol b{color:#fff}
   if (c.length >= 8 && c.length <= 20) {
     document.getElementById('code').textContent = c.length === 12 ? c.slice(0, 4) + ' ' + c.slice(4, 8) + ' ' + c.slice(8) : c;
     show('invite');
+    document.getElementById('openApp').href = 'magbit://join?c=' + c;
     var b = document.getElementById('copyBtn');
     b.onclick = function () {
       var t = 'הקוד שלי למגבית פרו: ' + c;
