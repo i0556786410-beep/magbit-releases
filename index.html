@@ -49,6 +49,7 @@ ol b{color:#fff}
   <section class="lg" id="get">
     <a class="btn gold" id="primary" href="#">הורדה</a>
     <a class="btn line" id="secondary" href="#"></a>
+    <a class="btn line" id="store" href="https://apps.microsoft.com/detail/9NBDF1NW4RXV">הורדה מ-Microsoft Store</a>
   </section>
 
   <section class="lg hide" id="android">
@@ -64,7 +65,8 @@ ol b{color:#fff}
   <section class="lg hide" id="windows">
     <h2>התקנה במחשב (Windows)</h2>
     <ol>
-      <li>לוחצים <b>הורדה</b> ופותחים את הקובץ <b>MagbitPro-Setup.exe</b>.</li>
+      <li>הכי פשוט: <b>הורדה מ-Microsoft Store</b>. מתקינים בלחיצה, בלי מסך אזהרה, והחנות מעדכנת לבד.</li>
+      <li>או הורדה ישירה: לוחצים <b>הורדה</b> ופותחים את הקובץ <b>MagbitPro-Setup.exe</b>.</li>
       <li>אם מופיע מסך כחול "Windows protected your PC": לוחצים <b>More info</b> ואז <b>Run anyway</b>.</li>
       <li>מסיימים את ההתקנה. מגבית פרו תופיע בתפריט ההתחלה ועל שולחן העבודה.</li>
     </ol>
@@ -87,7 +89,7 @@ ol b{color:#fff}
   function show(id) { document.getElementById(id).classList.remove('hide'); }
   if (android) { p.href = apk; p.textContent = 'הורדה לאנדרואיד'; s.href = exe; s.textContent = 'יש לי מחשב Windows'; show('android'); }
   else if (iphone) { p.href = apk; p.textContent = 'הורדה לאנדרואיד'; s.href = exe; s.textContent = 'הורדה למחשב Windows'; show('iphone'); }
-  else { p.href = exe; p.textContent = 'הורדה למחשב Windows'; s.href = apk; s.textContent = 'הורדה לאנדרואיד'; show('windows'); show('android'); }
+  else { p.href = 'https://apps.microsoft.com/detail/9NBDF1NW4RXV'; p.textContent = 'הורדה מ-Microsoft Store'; s.href = exe; s.textContent = 'הורדה ישירה למחשב'; document.getElementById('store').href = apk; document.getElementById('store').textContent = 'הורדה לאנדרואיד'; show('windows'); show('android'); }
   var c = (new URLSearchParams(location.search).get('c') || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
   if (c.length >= 8 && c.length <= 20) {
     document.getElementById('code').textContent = c.length === 12 ? c.slice(0, 4) + ' ' + c.slice(4, 8) + ' ' + c.slice(8) : c;
